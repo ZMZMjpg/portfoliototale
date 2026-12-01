@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV — Mohamed Alamine Zmzm</title>
+    <meta
+      name="description"
+      content="Version imprimable du CV de Mohamed Alamine Zmzm — développeur, monteur vidéo et entrepreneur."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #0d0d0d;
+        --muted: #5c5c5c;
+        --line: #dcdcdc;
+        --accent: #2b45c9;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f4f4f2;
+        color: var(--ink);
+        font-family: "Instrument Sans", system-ui, sans-serif;
+        font-size: 12.5px;
+        line-height: 1.6;
+      }
+      .bar {
+        position: sticky;
+        top: 0;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 20px;
+        background: #0d0d0d;
+        color: #f5f5f5;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 10px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+      .bar button,
+      .bar a {
+        background: #f5f5f5;
+        color: #0d0d0d;
+        border: none;
+        padding: 8px 14px;
+        font: inherit;
+        letter-spacing: inherit;
+        text-transform: inherit;
+        cursor: pointer;
+        text-decoration: none;
+      }
+      .page {
+        max-width: 820px;
+        margin: 24px auto 60px;
+        background: #fff;
+        padding: 46px 52px 40px;
+        box-shadow: 0 20px 60px -30px rgba(0, 0, 0, 0.35);
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 18px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 30px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+      }
+      .role {
+        margin: 6px 0 0;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .contact {
+        margin-top: 12px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 16px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 10px;
+        color: var(--muted);
+      }
+      .contact a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      section {
+        margin-top: 22px;
+      }
+      h2 {
+        margin: 0 0 10px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 9.5px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--accent);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 92px 1fr;
+        gap: 4px 16px;
+      }
+      .period {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 9.5px;
+        color: var(--muted);
+        padding-top: 2px;
+      }
+      .entry {
+        margin-bottom: 10px;
+      }
+      .entry strong {
+        font-weight: 600;
+      }
+      .entry p {
+        margin: 2px 0 0;
+      }
+      ul {
+        margin: 4px 0 0;
+        padding-left: 15px;
+      }
+      li {
+        margin-bottom: 2px;
+      }
+      .cols {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4px 28px;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      footer {
+        margin-top: 26px;
+        border-top: 1px solid var(--line);
+        padding-top: 10px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 9px;
+        color: var(--muted);
+      }
+      @media print {
+        body {
+          background: #fff;
+        }
+        .bar {
+          display: none;
+        }
+        .page {
+          margin: 0;
+          box-shadow: none;
+          padding: 0 0 0 0;
+          max-width: none;
+        }
+      }
+      @media (max-width: 640px) {
+        .page {
+          padding: 28px 22px;
+          margin: 12px;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .cols {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bar">
+      <span>CV — Mohamed Alamine Zmzm</span>
+      <span style="display: flex; gap: 8px">
+        <button onclick="window.print()">Imprimer / PDF</button>
+        <a href="/">Retour au portfolio</a>
+      </span>
+    </div>
+
+    <main class="page">
+      <header>
+        <h1>Mohamed Alamine Zmzm</h1>
+        <p class="role">
+          Étudiant en informatique · Développeur full stack · Monteur vidéo &amp; motion designer
+        </p>
+        <div class="contact">
+          <span>Sousse, Tunisie</span>
+          <a href="mailto:mhmdzmzm451@gmail.com">mhmdzmzm451@gmail.com</a>
+          <span>+216 29 253 725</span>
+          <a href="https://github.com/ZMZMjpg">github.com/ZMZMjpg</a>
+          <a href="https://linkedin.com/in/mohamedzm">linkedin.com/in/mohamedzm</a>
+        </div>
+      </header>
+
+      <section>
+        <h2>Profil</h2>
+        <p>
+          Étudiant en dernière année de Licence en Informatique à l'ISITCOM de Sousse. Parcours à la
+          rencontre du développement informatique, de la création audiovisuelle et de
+          l'entrepreneuriat. Approche polyvalente, orientée vers la résolution de problèmes et la
+          réalisation de projets concrets.
+        </p>
+      </section>
+
+      <section>
+        <h2>Expériences</h2>
+        <div class="grid">
+          <div class="period">Juin 2026<br />1 mois</div>
+          <div class="entry">
+            <strong>PioneerTech — Stage professionnel</strong>
+            <p class="muted">Djerba, Tunisie · Développeur Full Stack &amp; monteur vidéo</p>
+            <ul>
+              <li>
+                Conception et développement de PioneerTrack, plateforme de communication entre les
+                clients et l'entreprise, avec gestion et suivi des projets par jalons.
+              </li>
+              <li>Participation aux activités de création audiovisuelle de l'entreprise.</li>
+            </ul>
+          </div>
+
+          <div class="period">Freelance</div>
+          <div class="entry">
+            <strong>Upwork — Freelance Video Editor &amp; Motion Designer</strong>
+            <p class="muted">Clients internationaux · À distance</p>
+            <ul>
+              <li>
+                Contenus pour réseaux sociaux, publicités, podcasts et formats longs ; gestion
+                autonome des missions, négociation et respect des délais.
+              </li>
+              <li>170+ vidéos livrées · 100 % Job Success Score · $2K+ de revenus · Top Rated.</li>
+            </ul>
+          </div>
+
+          <div class="period">Initiative</div>
+          <div class="entry">
+            <strong>VYRAL Agency — Fondateur et directeur créatif</strong>
+            <p class="muted">Agence créative · Montage vidéo &amp; motion design</p>
+            <ul>
+              <li>
+                Conception de l'identité numérique, développement du site web et réflexion autour de
+                la gestion des projets et des collaborateurs.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Formation</h2>
+        <div class="grid">
+          <div class="period">2024 — 2027</div>
+          <div class="entry">
+            <strong>Licence en Informatique — ISITCOM</strong>
+            <p class="muted">
+              Institut Supérieur d'Informatique et des Technologies de Communication, Sousse.
+              Dernière année en cours. Obtention prévue : juin 2027.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Compétences</h2>
+        <div class="cols">
+          <div>
+            <strong>Développement</strong>
+            <p class="muted">
+              HTML/CSS, JavaScript, React, Python, Java, PHP, SQL, Firebase, Supabase, Git/GitHub,
+              Android (niveau intermédiaire).
+            </p>
+          </div>
+          <div>
+            <strong>Technologies &amp; infrastructure</strong>
+            <p class="muted">Docker, Linux, Machine Learning, Deep Learning, Computer Vision, UML (niveau débutant).</p>
+          </div>
+          <div>
+            <strong>Création audiovisuelle</strong>
+            <p class="muted">
+              Montage vidéo, motion design, étalonnage, montage de podcasts, Reels &amp; Shorts,
+              photographie, vidéographie, contenus publicitaires.
+            </p>
+          </div>
+          <div>
+            <strong>Design &amp; communication</strong>
+            <p class="muted">
+              UI/UX design (intermédiaire), branding, design graphique, gestion des réseaux sociaux,
+              création de contenu, présentation de projets.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Projets</h2>
+        <div class="grid">
+          <div class="period">Full Stack</div>
+          <div class="entry">
+            <strong>PioneerTrack</strong>
+            <p class="muted">
+              Plateforme de communication client/entreprise et de gestion de projets par jalons.
+            </p>
+          </div>
+          <div class="period">Web</div>
+          <div class="entry">
+            <strong>Budgify</strong>
+            <p class="muted">
+              Application de finances personnelles pour le suivi du budget mensuel — HTML, CSS,
+              JavaScript, Firebase.
+            </p>
+          </div>
+          <div class="period">Académique</div>
+          <div class="entry">
+            <strong>Plateforme PFA</strong>
+            <p class="muted">
+              Gestion des projets de fin d'année, authentification et backend Supabase — équipe de
+              trois étudiants.
+            </p>
+          </div>
+          <div class="period">Frontend</div>
+          <div class="entry">
+            <strong>Editopia</strong>
+            <p class="muted">Portfolio web pour un monteur vidéo — HTML, CSS, JavaScript.</p>
+          </div>
+          <div class="period">Frontend</div>
+          <div class="entry">
+            <strong>VYRAL Website</strong>
+            <p class="muted">
+              Site de l'agence créative VYRAL, conçu, développé et déployé indépendamment
+              (pulse-black-six.vercel.app).
+            </p>
+          </div>
+          <div class="period">Desktop</div>
+          <div class="entry">
+            <strong>Stock Manager</strong>
+            <p class="muted">Application Java de gestion de stock connectée à une base de données.</p>
+          </div>
+          <div class="period">DevOps</div>
+          <div class="entry">
+            <strong>kutt DevOps</strong>
+            <p class="muted">Clonage, conteneurisation et déploiement d'un projet avec Docker.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Initiatives</h2>
+        <ul>
+          <li><strong>VYRAL Agency</strong> — agence créative (fondée).</li>
+          <li><strong>Djerba Stays</strong> — plateforme d'hébergement à Djerba (en développement).</li>
+          <li><strong>FLIPr</strong> — concept de produit magnétique imprimé en 3D.</li>
+          <li><strong>Zed</strong> — concept de marque de vêtements.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Langues</h2>
+        <p class="muted">
+          Arabe (langue maternelle) · Français (courant) · Anglais (bilingue) · Allemand
+          (conversationnel).
+        </p>
+      </section>
+
+      <footer>
+        Document généré depuis le portfolio — informations vérifiables sur demande.
+      </footer>
+    </main>
+  </body>
+</html>
